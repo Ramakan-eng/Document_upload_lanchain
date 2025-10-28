@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is transforming industries by automating complex tasks and enabling data-driven decisions.
+LangChain is an open-source framework that simplifies building applications using large language models (LLMs) such as GPT.
+It allows developers to connect language models with external data sources, tools, and APIs to create powerful AI agents.
+The TextLoader in LangChain helps load text documents from files, making it easy to use your own data for retrieval and summarization.
+With LangChain, you can build applications like chatbots, document summarizers, question-answering systems, and intelligent assistants.
